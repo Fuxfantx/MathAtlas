@@ -1,0 +1,29 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Scratch and local study material
+.scratch/
+.pnp/
+.pnp-archive/
+scratch-*/
+*.log
+
+# Lean build artifacts (source repositories are separate)
+.lake/
+lake-packages/
+
+# Node
+node_modules/

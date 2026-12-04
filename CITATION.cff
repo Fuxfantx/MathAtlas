@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use MathAtlas, cite this metadata entry. For the underlying results, cite the original repositories at the commits listed in sources.md."
+title: "MathAtlas: a navigation and recall atlas for GRH-compact, OpenAI/math, and pequalnp-proofs"
+abstract: "A study atlas of the mathematical technology, proof structure, and Lean engineering in three large Lean 4 repositories. It is a navigation and recall resource, not an independent proof check."
+type: software
+license: MIT-0
+version: 1.0.0
+date-released: 2026-12-04
+authors:
+  - name: "The MathAtlas authors"
+keywords:
+  - Lean 4
+  - formal mathematics
+  - GRH
+  - P vs NP
+  - proof complexity
+  - GCT
+  - mathematical technology

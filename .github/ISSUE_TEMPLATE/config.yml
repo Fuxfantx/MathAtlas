@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Source repository question
+    url: https://github.com/open-goat/pequalnp-proofs
+    about: For checker behavior, Lean build errors, or a theorem in the P vs NP fleet, ask the source repository.
