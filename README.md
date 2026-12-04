@@ -99,6 +99,15 @@ The atlas is a **navigation and recognition tool**. It does not replay the sourc
 does not replace the checker in the source repository. Where a claim matters, follow the cited
 file and line, then check the source at the pinned commit.
 
+### Labels used in this atlas
+
+| Label | Meaning |
+|---|---|
+| **Checked in source** | The source repository's checker accepted a file with that exact theorem at the pinned commit. This is a statement about the file, not a completed route or an independent verification. |
+| **Source claim** | The source project or its documentation asserts it; MathAtlas reports it without independently confirming the mathematics. |
+| **Atlas summary** | A navigation aid written for this atlas, derived from reading the cited files. It can be incomplete or wrong; the source wins. |
+| **Open / planned** | Not checked at the pinned commit, or explicitly marked as a plan, conjecture, or suggested route. |
+
 ## Documentation conventions
 
 - All documents are UTF-8 with LF line endings and no BOM.
