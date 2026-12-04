@@ -1,5 +1,7 @@
 # MathAtlas
 
+[English](README.md) | **简体中文**
+
 [![License: MIT-0](https://img.shields.io/badge/License-MIT--0-blue.svg)](LICENSE)
 [![Lean 4](https://img.shields.io/badge/Lean-4-8a2be2.svg)](https://lean-lang.org/)
 [![Status: research atlas](https://img.shields.io/badge/status-research%20atlas-orange.svg)](#状态与可信度)
